@@ -1,0 +1,7 @@
+# Print text to the screen
+print("Hello, World!")
+
+# Store data in variables
+name = "Alex"
+age = 25
+print(f"My name is {name} and I am {age} years old.")
